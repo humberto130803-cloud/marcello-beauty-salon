@@ -1,0 +1,53 @@
+{
+  "google": {
+    "name": "Marcello Beauty Salon",
+    "category": "Centro de estética",
+    "address": "2GVR+JCX, Panamá, Provincia de Panamá",
+    "phone": "",
+    "website": "",
+    "hours": {},
+    "rating": "4.9",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Blossom 93\nLocal Guide · 47 opiniones · 113 fotos",
+        "stars": "5",
+        "text": "Mi salón de belleza preferido. Mis hijos y familia van a atenderse y siempre quedan satisfechos con el servicio. El administrador es una persona muy amable y amigable. Recomendado."
+      },
+      {
+        "name": "Blossom 93\nLocal Guide · 47 opiniones · 113 fotos",
+        "stars": "5",
+        "text": "Mi salón de belleza preferido. Mis hijos y familia van a atenderse y siempre quedan satisfechos con el servicio. El administrador es una persona muy amable y amigable. Recomendado."
+      },
+      {
+        "name": "Sofi\nLocal Guide · 19 opiniones · 21 fotos",
+        "stars": "5",
+        "text": "Muy buen servicio y atención. Siempre quedo contenta cuando voy y mi cabello espectacular. Desde que lo conocí, no lo cambio"
+      },
+      {
+        "name": "Sofi\nLocal Guide · 19 opiniones · 21 fotos",
+        "stars": "5",
+        "text": "Muy buen servicio y atención. Siempre quedo contenta cuando voy y mi cabello espectacular. Desde que lo conocí, no lo cambio"
+      },
+      {
+        "name": "Frida Xiomara Govea Garcia\nLocal Guide · 183 opiniones · 171 fotos",
+        "stars": "4",
+        "text": "Excelente... he visitado el salón 2 veces y me han arreglado el cabello como me gusta."
+      },
+      {
+        "name": "Frida Xiomara Govea Garcia\nLocal Guide · 183 opiniones · 171 fotos",
+        "stars": "4",
+        "text": "Excelente... he visitado el salón 2 veces y me han arreglado el cabello como me gusta."
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T00:48:30.222737"
+}
